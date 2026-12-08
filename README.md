@@ -1,10 +1,10 @@
-# Baltoro20 GTag
+# Baltoro20 Analytics
 
 WordPress plugin that adds the Google tag (gtag.js) for GA4 (`G-`), Google Ads (`AW-`), Floodlight (`DC-`) and Google tag (`GT-`) IDs, with Consent Mode v2. Updates itself from GitHub Releases.
 
 ## Install on a client site
 
-Download `baltoro20-gtag.zip` from the [latest release](https://github.com/20Twenty-Design/baltoro20-gtag/releases/latest), then go to **Plugins > Add New > Upload Plugin**. Configure it in **Settings > GTag**.
+Download `baltoro20-gtag.zip` from the [latest release](https://github.com/20Twenty-Design/baltoro20-gtag/releases/latest), then go to **Plugins > Add New > Upload Plugin**. Configure it in **Settings > Analytics**.
 
 Do not use GitHub's "Source code (zip)". It has the wrong folder name and is missing `vendor/`.
 

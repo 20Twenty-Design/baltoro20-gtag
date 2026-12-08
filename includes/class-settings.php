@@ -69,7 +69,7 @@ final class Baltoro20_GTag_Settings {
 				'invalid_tag_ids',
 				sprintf(
 					/* translators: %s: list of rejected IDs */
-					__( 'Ignored invalid tag IDs: %s. Use G-, AW-, DC- or GT- IDs. GTM- containers are not loaded by gtag.js.', 'baltoro20-gtag' ),
+					__( 'These IDs weren’t saved because they don’t look right: %s. IDs start with G- (Google Analytics), AW- (Google Ads), DC- (Floodlight) or GT- (Google tag). Tag Manager (GTM-) IDs aren’t supported.', 'baltoro20-gtag' ),
 					esc_html( implode( ', ', $invalid ) )
 				)
 			);

@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       Baltoro20 GTag
+ * Plugin Name:       Baltoro20 Analytics
  * Plugin URI:        https://github.com/20Twenty-Design/baltoro20-gtag
- * Description:       Google tag (gtag.js) for GA4, Google Ads, Floodlight and Google tag IDs, with Consent Mode v2 and auto-updates from GitHub.
+ * Description:       Connects your site to Google Analytics and Google Ads (gtag.js), with cookie consent support and automatic updates.
  * Version:           1.0.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
