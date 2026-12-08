@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+.distignore
+bin
+build
+composer.json
+composer.lock
+README.md
+CLAUDE.md
+.DS_Store
+*.zip

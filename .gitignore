@@ -1,0 +1,6 @@
+/vendor/
+/build/
+*.zip
+.DS_Store
+.idea/
+.vscode/
