@@ -3,7 +3,7 @@
  * Plugin Name:       Baltoro20 Analytics
  * Plugin URI:        https://github.com/20Twenty-Design/baltoro20-gtag
  * Description:       Connects your site to Google Analytics and Google Ads (gtag.js), with cookie consent support and automatic updates.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            20Twenty Design
@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BALTORO20_GTAG_VERSION', '1.0.0' );
+define( 'BALTORO20_GTAG_VERSION', '1.1.0' );
 define( 'BALTORO20_GTAG_FILE', __FILE__ );
 define( 'BALTORO20_GTAG_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BALTORO20_GTAG_URL', plugin_dir_url( __FILE__ ) );
